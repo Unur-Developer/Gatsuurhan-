@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ангийн гацуур · Шинэ жил 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Manrope:wght@400;600;800&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#10243A;--night2:#183653;--fir:#1E5A47;--fir2:#2B7A5F;--snow:#F3F6F8;--gold:#F4B740;--berry:#D1405B;--frost:#8FB8CC;--paper:#FBF3DF}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{font:16px/1.5 Manrope,system-ui,sans-serif;color:var(--snow);background:radial-gradient(1.5px 1.5px at 20% 12%,#fff8,transparent),radial-gradient(1.5px 1.5px at 78% 8%,#fff8,transparent),radial-gradient(1px 1px at 55% 22%,#fff6,transparent),radial-gradient(1px 1px at 90% 30%,#fff6,transparent),linear-gradient(#10243A,#183653);background-attachment:fixed;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+h1,h2,h3{font-family:Unbounded,Manrope,sans-serif;font-weight:700;line-height:1.2}
+button,input,textarea{font:inherit;color:inherit}
+.wrap{max-width:520px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top)) 18px 24px}
+header h1{font-size:22px}header p{color:var(--frost);font-size:14px;margin-top:2px}
+.card{background:#ffffff12;border:1px solid #ffffff1f;border-radius:20px;padding:18px;margin-top:16px}
+label{display:block;font-size:13px;color:var(--frost);margin:12px 0 4px}
+input,textarea{width:100%;background:#0c1b2c;border:1.5px solid #ffffff2a;border-radius:12px;padding:12px 14px;outline:none}
+input:focus,textarea:focus,button:focus-visible{border-color:var(--gold);outline:2px solid var(--gold);outline-offset:2px}
+textarea{min-height:130px;resize:vertical}
+.btn{background:var(--gold);color:#2a1d00;border:0;border-radius:14px;padding:13px 18px;font-weight:800;width:100%;margin-top:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--snow);border:1.5px solid #ffffff3a}
+.btn.sm{width:auto;padding:8px 12px;margin:0;font-size:13px;border-radius:10px}
+.btn.red{background:var(--berry);color:#fff}
+.tabs{display:flex;gap:6px;background:#0c1b2c;border-radius:14px;padding:4px;margin-top:16px}
+.tabs button{flex:1;border:0;background:none;padding:10px;border-radius:10px;font-weight:700;color:var(--frost);cursor:pointer}
+.tabs button.on{background:var(--gold);color:#2a1d00}
+.av{display:flex;flex-wrap:wrap;gap:8px}
+.av button{font-size:24px;width:46px;height:46px;border-radius:14px;border:1.5px solid #ffffff2a;background:#0c1b2c;cursor:pointer}
+.av button.on{border-color:var(--gold);background:#f4b74026}
+nav{position:fixed;left:0;right:0;bottom:0;background:#0a1828f2;backdrop-filter:blur(10px);border-top:1px solid #ffffff1f;display:flex;padding:8px 8px calc(8px + env(safe-area-inset-bottom));z-index:5}
+nav button{flex:1;background:none;border:0;color:var(--frost);padding:6px 2px;font-size:12px;font-weight:700;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;position:relative}
+nav button span{font-size:22px}nav button.on{color:var(--gold)}
+nav i{position:absolute;top:2px;right:28%;width:9px;height:9px;border-radius:9px;background:var(--berry)}
+svg.tree{width:100%;height:auto;display:block;margin-top:8px}.tree-wrap{width:100%;max-width:560px;margin:8px auto 0;overflow:hidden}.class-tree{filter:drop-shadow(0 10px 18px #0005)}.class-tree .n{font-size:8.5px}.class-tree .e{dominant-baseline:middle}
+.o{cursor:pointer}.o text{text-anchor:middle}.o .e{font-size:18px}.o .n{font-size:9px;fill:#fff;font-weight:800;paint-order:stroke;stroke:#10243A;stroke-width:3px}
+.me-o .halo{animation:tw 1.8s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15}}
+@media(prefers-reduced-motion:reduce){.me-o .halo{animation:none}}
+.sheet{position:fixed;inset:0;background:#000a;z-index:9;display:flex;align-items:flex-end;justify-content:center}
+.sheet>div{background:var(--night2);width:100%;max-width:520px;border-radius:24px 24px 0 0;padding:20px 18px calc(20px + env(safe-area-inset-bottom))}
+.note{font-size:12.5px;color:var(--frost);margin-top:8px}
+.paper{background:var(--paper);color:#3a2a14;border-radius:6px 6px 14px 6px;padding:16px 18px;margin-top:14px;font-family:Caveat,cursive;font-size:24px;line-height:1.25;box-shadow:0 6px 18px #0006;white-space:pre-wrap;word-break:break-word}
+.paper:nth-child(even){transform:rotate(.8deg)}.paper:nth-child(odd){transform:rotate(-.6deg)}
+.paper small{display:block;font:600 12px Manrope;color:#8a7350;margin-top:8px}
+.msgs{display:flex;flex-direction:column;gap:6px;max-height:260px;overflow:auto;margin-top:10px}
+.b{background:#ffffff18;border-radius:14px 14px 14px 4px;padding:8px 12px;max-width:84%;align-self:flex-start;word-break:break-word}
+.b.me{background:var(--gold);color:#2a1d00;border-radius:14px 14px 4px 14px;align-self:flex-end}
+.row{display:flex;gap:8px;margin-top:10px;align-items:flex-end}.row textarea{min-height:46px;height:46px}
+.big{font-size:56px;text-align:center}
+.item{border-top:1px solid #ffffff1a;padding:10px 0;font-size:14px;word-break:break-word}.item.hid{opacity:.45}
+.item b{color:var(--gold)}
+#toast{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top));transform:translateX(-50%);background:var(--snow);color:#10243A;padding:10px 16px;border-radius:12px;font-weight:700;z-index:20;display:none;max-width:90%}
+details summary{cursor:pointer;color:var(--gold);font-weight:700}
+a.lnk{color:var(--frost);font-size:13px;background:none;border:0;text-decoration:underline;cursor:pointer;margin-top:18px;display:block;text-align:center;width:100%}
+.hero{width:100%;display:block;border-radius:20px}
+.center{text-align:center}header.center h1{color:var(--gold);font-size:25px;margin-top:8px}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px;text-align:center}
+.cd div{background:#ffffff12;border:1px solid #ffffff1f;border-radius:14px;padding:8px 0;font-size:11px;color:var(--frost)}
+.cd b{display:block;font:700 19px Unbounded,sans-serif;color:var(--gold)}
+.alert{display:block;width:100%;margin-top:14px;background:linear-gradient(135deg,#D1405B,#9d2f55);border:1px solid #ffffff40;border-radius:18px;padding:16px;font-weight:800;cursor:pointer}
+.alert span{display:block;font-size:34px}
+.person{display:flex;align-items:center;gap:12px;background:#ffffff10;border:1px solid #ffffff1c;border-radius:14px;padding:10px 12px;margin-top:8px}
+.person .i{font-size:26px}.person b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}.person small{display:block;color:var(--frost);font-weight:400}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chips button{background:#ffffff14;border:1px solid #ffffff2a;border-radius:20px;padding:6px 11px;font-size:13px;cursor:pointer}
+.task{display:flex;gap:10px;align-items:center;margin-top:12px;font-size:14px;color:var(--snow)}.task input{width:20px;height:20px;flex:none;accent-color:var(--gold)}
+.sheet>div{max-height:92dvh;overflow:auto}
+.snow{position:fixed;top:-10px;width:5px;height:5px;border-radius:9px;background:#fff9;pointer-events:none;z-index:4;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(30px,105vh)}}
+@media(prefers-reduced-motion:reduce){.snow{display:none}}
+.o:focus{outline:none}.o:focus-visible circle:first-of-type{stroke:#F4B740;stroke-width:4}
+nav i{right:18%;top:0;width:auto;min-width:17px;height:17px;font:800 10px/17px Manrope;font-style:normal;color:#fff;text-align:center}
+
+/* UI polish: premium winter interface */
+:root{--cream:#fff8ed;--glass:rgba(255,255,255,.085);--line:rgba(255,255,255,.14)}
+body{background:radial-gradient(ellipse at 50% -10%,#36558b 0%,transparent 46%),radial-gradient(ellipse at 100% 45%,#21476a 0%,transparent 42%),linear-gradient(160deg,#0b1732,#142d50 55%,#10243a);}
+.wrap{padding-left:16px;padding-right:16px}
+.card{background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.055));border:1px solid rgba(255,255,255,.16);box-shadow:0 12px 34px rgba(0,0,0,.16);backdrop-filter:blur(12px)}
+.btn{box-shadow:0 7px 18px rgba(244,183,64,.18);transition:transform .18s,filter .18s,box-shadow .18s}
+.btn:active,.chips button:active,.av button:active{transform:scale(.97)}
+.btn:hover{filter:brightness(1.06);box-shadow:0 9px 22px rgba(244,183,64,.25)}
+.tabs{border:1px solid rgba(255,255,255,.09);box-shadow:inset 0 1px 5px #0003}
+.tabs button.on{box-shadow:0 3px 10px #f4b74040}
+.person{transition:transform .18s,border-color .18s}.person:active{transform:scale(.985)}
+.paper{position:relative;border:1px solid #e7d8b8;box-shadow:0 9px 24px #0004}
+.sheet>div{border:1px solid #ffffff20;box-shadow:0 -14px 44px #0006}
+nav{box-shadow:0 -8px 26px #0004}
+nav button.on span{filter:drop-shadow(0 0 8px #f4b74099)}
+.tree-stage{margin-top:12px;padding:14px 10px 8px;border:1px solid #ffffff1c;border-radius:24px;background:radial-gradient(ellipse at 50% 65%,#2b795b66,transparent 58%),linear-gradient(145deg,#ffffff0d,#ffffff04);overflow:hidden}
+.tree-stage .tree{margin:0;filter:drop-shadow(0 10px 16px #0005)}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 2px 8px}
+.section-head h2{font-size:15px}.pill{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:99px;background:#f4b74020;color:var(--gold);font-size:11px;font-weight:800}
+.letter-ornaments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.ornament{min-height:82px;display:flex;align-items:center;gap:10px;text-align:left;padding:12px;border-radius:16px;background:linear-gradient(145deg,#ffffff18,#ffffff09);border:1px solid #ffffff20;color:var(--snow);cursor:pointer}
+.ornament .env{font-size:28px}.ornament b{display:block;font-size:12px}.ornament small{display:block;color:var(--frost);font-size:10px;margin-top:3px}
+.ornament.special{border-color:#f4b74099;background:linear-gradient(145deg,#f4b74025,#ffffff09)}
+.ornament:disabled{opacity:.78;cursor:not-allowed}
+.lock-banner{margin-top:10px;padding:12px;border-radius:14px;background:#f4b74016;border:1px solid #f4b74055;color:#ffe2a0;font-size:12px}
+.mission{display:flex;align-items:flex-start;gap:10px;padding:12px;border-radius:14px;background:#ffffff0c;border:1px solid #ffffff12;margin-top:8px}
+.mission .mi{font-size:23px}.mission b{display:block;font-size:13px}.mission small{display:block;color:var(--frost);font-size:11px;margin-top:2px}
+@media(min-width:420px){.wrap{padding-left:20px;padding-right:20px}.letter-ornaments{grid-template-columns:repeat(3,minmax(0,1fr))}.class-tree .n{font-size:9px}}
+@media(max-width:380px){.class-tree .n{font-size:8px}.tree-wrap{margin-left:-4px;width:calc(100% + 8px)}}
+
+
+.tree-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.tree-choice{border:1px solid #ffffff25;border-radius:16px;padding:10px;background:#ffffff0b;color:var(--snow);text-align:center;cursor:pointer}
+.tree-choice.on{border:2px solid var(--gold);background:#f4b74020;box-shadow:0 0 0 3px #f4b74022}
+.tree-choice .preview{font-size:38px;display:block;margin-bottom:4px}
+.progress{height:9px;border-radius:99px;background:#ffffff20;overflow:hidden;margin-top:8px}.progress span{height:100%;display:block;background:linear-gradient(90deg,#f4b740,#ffe5a1);border-radius:99px;transition:width .25s}
+.admin-filter{width:100%;margin:10px 0 4px}.admin-filter input{background:#0c1b2c}
+.mission.done{border-color:#f4b74066;background:#f4b74013}.mission.done b{text-decoration:line-through;color:#ffe2a0}
+@media(max-width:360px){.tree-choices{grid-template-columns:1fr}}
+
+/* V4: Secret Santa privacy + golden draw + letter details */
+.letter-hanger{transform-box:fill-box;transform-origin:50% 0%;animation:ornamentSway 3.8s ease-in-out infinite}
+.letter-hanger:nth-of-type(2n){animation-delay:-1.3s}.letter-hanger:nth-of-type(3n){animation-delay:-2.1s}
+@keyframes ornamentSway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.golden-card{border:1px solid #f4c85b;background:radial-gradient(ellipse at top,#f4c85b30,transparent 75%),linear-gradient(145deg,#47351b,#1d2944);box-shadow:0 0 24px #f4c85b22}
+.golden-mark{display:inline-flex;align-items:center;gap:6px;border:1px solid #f4c85b88;background:#f4c85b20;color:#ffe39a;border-radius:999px;padding:6px 10px;font-size:12px;font-weight:800}
+.letter-kind{display:flex;gap:7px;flex-wrap:wrap;margin:8px 0 12px}.letter-kind button{border:1px solid #ffffff30;border-radius:999px;background:#ffffff0c;color:var(--snow);padding:8px 11px;font-size:12px}.letter-kind button.on{background:#f4b74025;border-color:var(--gold);color:#ffe39a}
+@media(prefers-reduced-motion:reduce){.letter-hanger{animation:none}}
+</style>
+</head>
+<body>
+<div id="app"></div><div id="toast" role="status"></div>
+<script>
+const U='https://tneyuvhijdzhbrpomlpa.supabase.co',K='sb_publishable_xc-zm9DJB3DT9C-wCmK0SA_mNOJL1lK';
+const AV=['⭐','🔔','🍬','🎁','❄️','🧦','🕊️','❤️','🌙','🦌','⛄','🍪'];
+const ERR={BAD_CODE:'Ангийн код буруу байна',BAD_NAME:'Нэр 2–30 тэмдэгт байх ёстой',BAD_PIN:'PIN нь 4 оронтой тоо байх ёстой',NAME_TAKEN:'Энэ нэр бүртгэгдсэн байна. "Нэвтрэх" хэсгээр ор',BAD_LOGIN:'Нэр эсвэл PIN буруу байна',BAD_TO:'Хүлээн авагч буруу байна',LOCKED:'Олон удаа буруу оруулсан. Түр хүлээгээд дахин оролд',RATE:'Хэт олон илгээлээ. Түр хүлээгээд дахин оролд',EMPTY:'Юм бичнэ үү',TOO_FEW:'Сугалаанд дор хаяж 3 хүн хэрэгтэй',ALREADY_DRAWN:'Сугалаа хийгдсэн байна',NO_DRAW:'Сугалаа хараахан хийгдээгүй',NET:'Сүлжээний алдаа. Дахин оролдоно уу'};
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const S={token:localStorage.getItem('tk'),me:null,admin:false,tab:'tree',mode:'reg',av:'⭐',people:[],letters:[],santa:null,thread:null,reveal:false,ov:null,view:'tree',missions:[],adminFilter:''};
+const key=k=>k+'_'+(S.me?.id||'');
+const inbox=()=>[...(S.thread?.to_giftee||[]).filter(m=>m.role==='giftee'),...(S.thread?.from_santa||[]).filter(m=>m.role==='santa')].length;
+const newL=()=>Math.max(0,S.letters.filter(l=>!l.locked).length-(+localStorage.getItem(key('seen'))||0));
+const newM=()=>Math.max(0,inbox()-(+localStorage.getItem(key('seenm'))||0));
+let tt;function toast(m){const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(tt);tt=setTimeout(()=>t.style.display='none',3200)}
+async function api(fn,a={}){let r,t;try{r=await fetch(`${U}/rest/v1/rpc/${fn}`,{method:'POST',headers:{apikey:K,'Content-Type':'application/json'},body:JSON.stringify(a)});t=await r.text()}catch{throw new Error('NET')}
+let d=null;try{d=JSON.parse(t)}catch{}
+if(!r.ok){const m=(d&&d.message)||'NET';if(m==='AUTH'||m==='ADMIN'){S.token=null;localStorage.removeItem('tk');render()}throw new Error(m)}return d}
+const fail=e=>toast(ERR[e.message]||'Алдаа гарлаа');
+async function boot(){if(!S.token)return render();try{const w=await api('whoami',{p_token:S.token});if(!w.auth){S.token=null;localStorage.removeItem('tk');return render()}S.admin=w.is_admin;S.me=w.me||null;S.tab=S.admin?'a1':'tree';await load();render()}catch(e){render()}}
+async function load(){try{if(S.admin){S.ov=await api('admin_overview',{p_token:S.token})}else{const r=await Promise.all([api('list_people',{p_token:S.token}),api('my_letters',{p_token:S.token}),api('santa_status',{p_token:S.token}),api('santa_thread',{p_token:S.token}),api('santa_missions',{p_token:S.token})]);[S.people,S.letters,S.santa,S.thread,S.missions]=r}}catch(e){fail(e)}}
+function save(tk){S.token=tk;localStorage.setItem('tk',tk)}
+function logout(){S.reveal=false;S.view='tree';S.letters=[];S.thread=null;S.santa=null;document.title=TITLE;if(S.token)api('logout',{p_token:S.token}).catch(()=>{});S.token=null;S.admin=false;S.me=null;localStorage.removeItem('tk');render()}
+
+const HERO=`<svg class="hero" viewBox="0 0 360 160" aria-hidden="true"><rect width="360" height="160" fill="#132b48"/><circle cx="310" cy="34" r="17" fill="#FBE6A8"/><circle cx="319" cy="28" r="16" fill="#132b48"/><path d="M0 130L70 58L125 108L190 44L285 122L320 98L360 125V160H0Z" fill="#34527a"/><path d="M172 63L190 44L212 62L198 58L190 67L182 58Z" fill="#F3F6F8"/><path d="M0 132Q90 108 180 130T360 126V160H0Z" fill="#E6EEF6"/><path d="M55 118Q86 90 117 118V142H55Z" fill="#fff" stroke="#8FB8CC"/><path d="M55 118H117" stroke="#D1405B" stroke-width="3"/><rect x="80" y="122" width="13" height="20" fill="#F4B740"/><rect x="260" y="128" width="8" height="14" fill="#5a3b22"/><path d="M264 56L286 92H275L292 116H280L298 132H230L248 116H236L253 92H242Z" fill="#2B7A5F"/><text x="264" y="61" font-size="18" text-anchor="middle" fill="#F4B740">★</text></svg>`;
+const END=new Date(2027,0,1);
+function cdV(){let s=Math.max(0,Math.floor((END-Date.now())/1000));if(!s)return '<b>Шинэ жилийн мэнд! 🎉</b>';return [[Math.floor(s/86400),'өдөр'],[Math.floor(s/3600)%24,'цаг'],[Math.floor(s/60)%60,'мин'],[s%60,'сек']].map(([v,l])=>`<div><b>${String(v).padStart(2,'0')}</b>${l}</div>`).join('')}
+setInterval(()=>{const c=$('.cd');if(c)c.innerHTML=cdV()},1000);
+for(let i=0;i<28;i++){const f=document.createElement('i');f.className='snow';f.style.cssText=`left:${Math.random()*100}%;animation-duration:${8+Math.random()*10}s;animation-delay:-${Math.random()*18}s;opacity:${.3+Math.random()*.6}`;document.body.appendChild(f)}
+
+function render(){const a=$('#app');if(!S.token){a.innerHTML=authV();return bindAuth()}
+if(S.admin){a.innerHTML=adminV();return}
+a.innerHTML=userV();bindUser()}
+
+/* ---------- auth ---------- */
+function authV(){const reg=S.mode==='reg',adm=S.mode==='adm';return `<div class="wrap">${HERO}<header class="center"><h1>Ангийн гацуур</h1><p>Шинэ жил 2027 · нэргүй захидал, нууц монита</p></header><div class="cd">${cdV()}</div>
+<div class="card">${adm?'':`<div class="tabs"><button class="${reg?'on':''}" data-m="reg">Бүртгүүлэх</button><button class="${reg?'':'on'}" data-m="login">Нэвтрэх</button></div>`}
+${adm?`<h3 style="font-size:16px">Админ</h3><label>Админ код</label><input id="ac" type="password" autocomplete="off">`:`<label>Нэр</label><input id="nm" maxlength="30" autocomplete="off" placeholder="Жишээ: Билгүүн">
+<label>PIN (4 оронтой тоо)</label><input id="pin" type="password" inputmode="numeric" maxlength="4" autocomplete="off">
+${reg?`<label>Ангийн код</label><input id="cd" autocomplete="off" placeholder="Багшаас авна"><label>Модон дээрх чимэглэл</label><div class="av">${AV.map(x=>`<button type="button" data-a="${x}" class="${x===S.av?'on':''}">${x}</button>`).join('')}</div>`:''}`}
+<button class="btn" id="go">${adm?'Админаар орох':reg?'Бүртгүүлэх':'Нэвтрэх'}</button></div>
+<button class="lnk a" id="sw" style="display:none"></button><a class="lnk" id="swl" role="button" tabindex="0">${adm?'← Буцах':'Админ'}</a></div>`}
+function bindAuth(){document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{S.mode=b.dataset.m;render()});
+document.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{S.av=b.dataset.a;document.querySelectorAll('[data-a]').forEach(x=>x.classList.toggle('on',x===b))});
+$('#swl').onclick=()=>{S.mode=S.mode==='adm'?'login':'adm';render()};
+$('#go').onclick=async()=>{const bt=$('#go');bt.disabled=true;try{let r;
+if(S.mode==='adm')r=await api('admin_login',{p_code:$('#ac').value});
+else if(S.mode==='reg')r=await api('register',{p_name:$('#nm').value,p_pin:$('#pin').value,p_code:$('#cd').value,p_avatar:S.av});
+else r=await api('login',{p_name:$('#nm').value,p_pin:$('#pin').value});
+if(!r.ok)throw new Error(r.error);save(r.token);await boot()}catch(e){fail(e)}bt.disabled=false}}
+
+/* ---------- user app ---------- */
+const TABS=[['tree','🎄','Гацуур'],['letters','✉️','Захидал'],['santa','🎁','Монита'],['me','🙂','Би']];
+function nav(t){return `<nav>${t.map(([k,i,l])=>{const n=S.admin?0:k==='letters'?newL():k==='santa'?newM():0;return `<button data-t="${k}" class="${S.tab===k?'on':''}"><span>${i}</span>${l}${n?`<i>${n}</i>`:''}</button>`}).join('')}</nav>`}
+function userV(){const t=S.tab;return `<div class="wrap"><header><h1>${t==='tree'?'Ангийн гацуур':t==='letters'?'Танд ирсэн захидал':t==='santa'?'Нууц монита':'Миний хуудас'}</h1><p>${t==='tree'?'Чимэглэл дээр дарж нэргүй захидал бич':esc(S.me.name)}</p></header>${t==='tree'?treeV():t==='letters'?lettersV():t==='santa'?santaV():meV()}</div>${nav(TABS)}`}
+function treeV(){const P=S.people,N=P.length,n=newL(),list=S.view==='list';
+return `<div class="cd">${cdV()}</div>${n?`<button class="alert" id="open"><span>💌</span>Танд ${n} шинэ захидал ирлээ! Нээж унших</button>`:''}<div class="tabs"><button data-v="tree" class="${list?'':'on'}">🎄 Гацуур</button><button data-v="list" class="${list?'on':''}">👥 Манай анги (${N})</button></div>${list?listV():svgV()}`}
+function listV(){return S.people.map(p=>`<div class="person"><span class="i">${esc(p.avatar)}</span><b>${esc(p.name)}<small>💌 ${p.letters} захидал авсан</small></b>${p.id===S.me.id?'<small>Чи</small>':`<button class="btn sm" data-p="${esc(p.id)}">Захиа бичих</button>`}</div>`).join('')}
+function svgV(){
+const P=S.people,N=P.length,C=['#D1405B','#F4A62A','#3A9BD5','#8B6FD6','#2FAE86','#E06B3A'];
+if(!N)return `<div class="card center"><div class="big">🎄</div><p>Ангийнхан бүртгүүлэхэд гацуур чимэглэгдэнэ.</p></div>`;
+// Responsive rows: distribute everyone evenly instead of stacking names into a few crowded tiers.
+const cols=Math.max(1,Math.ceil(Math.sqrt(N*1.18))),rows=Math.ceil(N/cols),H=Math.max(500,150+rows*66),top=105,bottom=H-65;
+let out='',idx=0;
+for(let r=0;r<rows;r++){
+ const count=Math.min(cols,N-idx),y=top+r*((bottom-top)/Math.max(1,rows-1));
+ const half=Math.min(174,Math.max(48,(y-35)*.34));
+ for(let j=0;j<count;j++){
+  const p=P[idx],me=p.id===S.me.id;
+  const x=count===1?200:200-half+2*half*j/(count-1);
+  const rad=N>32?11:N>22?12:14,emoji=N>32?12:N>22?13:15;
+  const nm=p.name.length>(N>22?6:9)?p.name.slice(0,N>22?5:8)+'…':p.name;
+  out+=`<g class="o ${me?'me-o':''}" data-p="${esc(p.id)}" tabindex="0" role="button" aria-label="${esc(p.name)}" transform="translate(0 0)">${me?`<circle class="halo" cx="${x}" cy="${y}" r="${rad+7}" fill="#F4B74066"/>`:''}<circle cx="${x}" cy="${y}" r="${rad}" fill="${C[idx%6]}" stroke="#fff9" stroke-width="1.4"/><text class="e" x="${x}" y="${y+emoji*.34}" text-anchor="middle" font-size="${emoji}">${esc(p.avatar)}</text>${p.letters?`<circle cx="${x+rad-1}" cy="${y-rad+1}" r="6" fill="#fff"/><text x="${x+rad-1}" y="${y-rad+4}" font-size="7" font-weight="900" text-anchor="middle" fill="#D1405B">${p.letters>9?'9+':p.letters}</text>`:''}<text class="n" x="${x}" y="${y+rad+12}" text-anchor="middle">${esc(nm)}</text></g>`;
+  idx++;
+ }
+}
+const treeBottom=H-30;
+return `<div class="tree-wrap"><svg class="tree class-tree" viewBox="0 0 400 ${H}" role="img" aria-label="${N} сурагчтай ангийн гацуур"><ellipse cx="200" cy="${H-13}" rx="188" ry="10" fill="#E6EEF6"/><rect x="181" y="${H-65}" width="38" height="48" rx="5" fill="#68452b"/><path d="M200 30L282 175H250L330 310H295L385 ${treeBottom}H15L105 310H70L150 175H118Z" fill="#22684e" stroke="#2f8566" stroke-width="4" stroke-linejoin="round"/><path d="M126 164Q200 195 274 164M78 300Q200 350 322 300M25 ${treeBottom-8}Q200 ${treeBottom+15} 375 ${treeBottom-8}" fill="none" stroke="#FBE6A8" stroke-width="3" stroke-dasharray="1 12" stroke-linecap="round"/><text x="200" y="48" font-size="38" text-anchor="middle">🌟</text>${out}<text x="42" y="${H-26}" font-size="22">🎁</text><text x="336" y="${H-26}" font-size="22">🎁</text></svg></div><p class="note center">${N} хүн гацуураа чимсэн. Чимэглэл дээр дарж захидал бичээрэй. ✨</p>`
+}
+function lettersV(){const L=S.letters||[];localStorage.setItem(key('seen'),L.filter(l=>!l.locked).length);document.title=TITLE;const ornaments=L.map((l,i)=>`<button class="ornament ${l.special?'special':''}" data-letter="${i}" ${l.locked?'disabled':''}><span class="env">${l.locked?'🔒':l.special?'🌟':'💌'}</span><span><b>${l.locked?'Шинэ жилийн захидал':l.special?'Онцгой захидал':({encouragement:'Урам зориг',thanks:'Талархал',compliment:'Магтаал',wish:'Шинэ жилийн ерөөл'}[l.category]||'Нууц захидал')}</b><small>${l.locked?'12-р сарын 31-нд нээгдэнэ':new Date(l.at).toLocaleDateString('mn-MN')}</small></span></button>`).join('');return `<div class="tree-stage"><div class="center"><span class="pill">🎄 ЗӨВХӨН ЧИНИЙ ГАЦУУР</span></div>${personalTreeSvg(L.length)}<p class="note center">Чамд ирсэн захидал бүр гацуурын чинь чимэглэл боллоо.</p></div><div class="section-head"><h2>💌 Чиний захидлууд</h2><span class="pill">${L.length} захидал</span></div>${L.length?`<div class="letter-ornaments">${ornaments}</div>`:`<div class="card center"><div class="big">❄️</div><p>Одоогоор захидал ирээгүй байна.</p><p class="note">Найзууд чинь чамд урмын үг үлдээх болно.</p></div>`}<div id="letter-open"></div>`}
+function personalTreeSvg(n){const L=(S.letters||[]).slice(0,12),palettes=[['#247253','#57a47d'],['#278c69','#8bd5ad'],['#277c70','#9ad9c8'],['#397c9d','#a9dff0'],['#8b6828','#e7bd55'],['#24634f','#e9d6a4'],['#174b55','#78c9b0']],pal=palettes[S.me.tree_style||0]||palettes[0];const special=L.findIndex(x=>x.special);const ornaments=L.map((l,i)=>{const pos=l.special?{x:200,y:83}:{x:118+(i%4)*55,y:145+Math.floor(i/4)*70+(i%2)*8};return `<g class="letter-hanger" data-letter="${i}" tabindex="0" role="button"><path d="M${pos.x} ${pos.y-24}v12" stroke="#f4b740" stroke-width="2"/><rect x="${pos.x-15}" y="${pos.y-12}" width="30" height="24" rx="5" fill="${l.special?'#f8d77b':'#fff3dc'}" stroke="#c99a3b"/><text x="${pos.x}" y="${pos.y+6}" text-anchor="middle" font-size="15">${l.locked?'🔒':l.special?'🌟':'✉'}</text></g>`}).join('');return `<svg class="tree" viewBox="0 0 400 390" role="img" aria-label="Миний гацуур"><ellipse cx="200" cy="365" rx="150" ry="13" fill="#eaf3ff"/><path d="M200 22L278 155H246L325 260H286L360 350H40L114 260H75L154 155H122Z" fill="${pal[0]}" stroke="${pal[1]}" stroke-width="4" stroke-linejoin="round"/><text x="200" y="31" text-anchor="middle" font-size="35">⭐</text><path d="M120 160Q200 200 280 160M82 263Q200 310 318 263M48 340Q200 375 352 340" fill="none" stroke="#fbe6a8" stroke-width="3" stroke-dasharray="2 11" stroke-linecap="round"/>${ornaments}<rect x="177" y="345" width="46" height="22" rx="4" fill="#87572f"/></svg>`}
+const TASKS=['💌 Монитадаа нэргүй мессежээр урмын үг бич','🎨 Дуртай өнгө, амттаныг нь мэдэгдэхгүйгээр асуу','🍬 Жижигхэн амттан эсвэл наалт бэлэглэ','🤝 Түүнд хэн гэдгээ хэлэлгүйгээр нэг сайн үйл хий','✂️ Өөрийн гараар ил захидал хийж бэлэгтээ хавсарга','🕵️ Чатанд нь гурван сонирхолтой сэжүүр үлдээ','🎁 Бэлгээ өөрийн гараар чимэглэ','✨ Шинэ жилийн мэндчилгээний богино ерөөл бэлд'];
+function tasksV(){const done=new Set((S.missions||[]).filter(x=>x.completed).map(x=>+x.task_id));const count=done.size;return `<div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><h3 style="font-size:15px">💡 Монитагийн даалгавар</h3><span class="pill">${count}/8 · ${Math.round(count/8*100)}%</span></div><div class="progress"><span style="width:${count/8*100}%"></span></div>${TASKS.map((t,i)=>`<label class="mission ${done.has(i)?'done':''}"><input type="checkbox" data-k="${i}" ${done.has(i)?'checked':''}><span><b>${t}</b><small>${done.has(i)?'Биелүүлсэн ✓':'Биелүүлсний дараа тэмдэглээрэй'}</small></span></label>`).join('')}<p class="note">Даалгавраа биелүүлэх тусам ахиц чинь хадгалагдана. Хүний тав тух, зөвшөөрлийг үргэлж хүндлээрэй.</p></div>`}
+function bub(m,mine){return `<div class="b ${mine?'me':''}">${esc(m.body)}</div>`}
+function threads(){const T=S.thread||{to_giftee:[],from_santa:[]},g=S.santa?.giftee;return `<div class="card"><h3 style="font-size:15px">🎁 Чиний сугалсан хүнд</h3><p class="note">${g?esc(g.name)+' руу нэрээ нууцлан бичнэ.': 'Сугалсан хүн хараахан олдсонгүй.'}</p><div class="msgs" id="m1">${T.to_giftee.map(m=>bub(m,m.role==='santa')).join('')||'<p class="note">Одоогоор мессеж алга.</p>'}</div><div class="row"><textarea id="i1" maxlength="600" placeholder="Нэрээ хэлэлгүйгээр юм бич"></textarea><button class="btn sm" data-s="to_giftee:i1">Илгээх</button></div></div>
+<div class="card"><h3 style="font-size:15px">🤫 Чамайг сугалсан нууц монита</h3><p class="note">Чамд бичиж буй хүүхдийн нэр чамд харагдахгүй.</p><div class="msgs" id="m2">${T.from_santa.map(m=>bub(m,m.role==='giftee')).join('')||'<p class="note">Нууц монита чинь одоохондоо чамд бичээгүй байна.</p>'}</div><div class="row"><textarea id="i2" maxlength="600" placeholder="Хариу бич"></textarea><button class="btn sm" data-s="to_santa:i2">Илгээх</button></div></div>`}
+function santaV(){const s=S.santa;if(!s)return '';localStorage.setItem(key('seenm'),inbox());if(!s.drawn)return `<div class="card"><div class="big">🎁</div><p style="text-align:center;margin-top:8px">Сугалаа хараахан эхлээгүй байна. Одоо ${s.people} хүн бүртгүүлсэн.</p></div>`;
+if(!s.giftee)return `<div class="card"><p>Одоогоор чамд сугалаа оноогдоогүй байна. Админд хэлээрэй.</p></div>${threads()}`;const g=s.giftee;
+const rv=s.revealed?`<div class="card center" style="border-color:var(--gold)"><div class="big">${s.santa?esc(s.santa.avatar):'🎅'}</div><p>Нууц тайлагдлаа! Чиний нууц монита:</p><h2>${s.santa?esc(s.santa.name):'Олдсонгүй'}</h2></div>`:'';
+const gold=s.is_golden?`<div class="card golden-card center"><span class="golden-mark">👑 АЛТАН МОНИТА</span><h3 style="margin-top:10px">Чи харилцан сугалсан Алтан монитагийн хос боллоо!</h3><p class="note">Та хоёр бие биеэ сугалсан тул хоёулаа Алтан монита. Бусад хүүхдэд энэ хослол харагдахгүй.</p></div>`:'';return gold+rv+`<div class="card" style="text-align:center">${S.reveal?`<div class="big">${esc(g.avatar)}</div><h2 style="font-size:20px;margin-top:6px">${esc(g.name)}</h2><p class="note">Чи энэ хүндээ бэлэг өгнө. Хэнд ч хэлж болохгүй!</p>${g.wish?`<p style="margin-top:10px"><b style="color:var(--gold)">Хүсэж буй зүйл:</b> ${esc(g.wish)}</p>`:''}<button class="btn ghost" id="hide">Нуух</button>`:`<div class="big">🤫</div><p class="note">Хажууд хүн байхгүй үед нээ</p><button class="btn" id="rev">Хэнийг сугалснаа харах</button>`}</div>${threads()}${tasksV()}<p class="note">Мессежийг админ хянадаг.</p>`}
+function meV(){const styles=['Сонгодог','Хөөрхөн','Чихэрлэг','Цасан','Алтан','Гар хийцийн','Гэрэлт'];return `<div class="card"><h3 style="font-size:16px">🎄 Миний гацуурын загвар</h3><p class="note">Өөрийн гацуурын өнгө төрхийг сонгоорой.</p><div class="tree-choices">${styles.map((x,i)=>`<button type="button" class="tree-choice ${(S.me.tree_style||0)===i?'on':''}" data-style="${i}"><span class="preview">${['🎄','🌲','🍭','❄️','✨','🎀','💡'][i]}</span><b>${x}</b></button>`).join('')}</div><label>Чимэглэл</label><div class="av">${AV.map(x=>`<button type="button" data-a="${x}" class="${x===S.me.avatar?'on':''}">${x}</button>`).join('')}</div><label>Надад ямар бэлэг таалагдах вэ? (монита чинь харна)</label><textarea id="wish" maxlength="200" style="min-height:80px">${esc(S.me.wish)}</textarea><button class="btn" id="sp">Хадгалах</button></div><button class="btn ghost" id="lo">Гарах</button>`}
+function bindUser(){document.querySelectorAll('nav [data-t]').forEach(b=>b.onclick=async()=>{S.tab=b.dataset.t;await load();render();scrollTo(0,0)});
+document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{S.view=b.dataset.v;render()});const op=$('#open');if(op)op.onclick=()=>{S.tab='letters';render()};document.querySelectorAll('[data-letter]').forEach(b=>{const openLetter=()=>{const l=S.letters[+b.dataset.letter];if(!l||l.locked)return;const box=$('#letter-open');box.innerHTML=`<div class="paper">${esc(l.body)}<small>Нэргүй найзаас · ${new Date(l.at).toLocaleDateString('mn-MN')}</small></div>`;box.scrollIntoView({behavior:'smooth',block:'center'})};b.onclick=openLetter;b.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}}});
+document.querySelectorAll('[data-k]').forEach(c=>c.onchange=async()=>{c.disabled=true;try{await api('santa_toggle_mission',{p_token:S.token,p_task:+c.dataset.k,p_done:c.checked});await load();render()}catch(e){c.checked=!c.checked;fail(e)}finally{c.disabled=false}});
+document.querySelectorAll('.person [data-p]').forEach(b=>b.onclick=()=>compose(b.dataset.p));
+document.querySelectorAll('.o').forEach(o=>{const f=()=>compose(o.dataset.p);o.onclick=f;o.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}}});
+const r=$('#rev');if(r)r.onclick=()=>{S.reveal=true;render()};const h=$('#hide');if(h)h.onclick=()=>{S.reveal=false;render()};
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=async()=>{const[d,id]=b.dataset.s.split(':'),v=$('#'+id).value;if(!v.trim())return toast(ERR.EMPTY);b.disabled=true;try{await api('santa_send',{p_token:S.token,p_dir:d,p_body:v});await load();render()}catch(e){fail(e)}b.disabled=false});
+if(S.tab==='me'){let av=S.me.avatar,treeStyle=S.me.tree_style||0;document.querySelectorAll('[data-style]').forEach(b=>b.onclick=()=>{treeStyle=+b.dataset.style;document.querySelectorAll('[data-style]').forEach(x=>x.classList.toggle('on',x===b))});document.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{av=b.dataset.a;document.querySelectorAll('[data-a]').forEach(x=>x.classList.toggle('on',x===b))});
+$('#sp').onclick=async()=>{try{await api('set_profile',{p_token:S.token,p_avatar:av,p_wish:$('#wish').value,p_tree_style:treeStyle});S.me.avatar=av;S.me.wish=$('#wish').value;S.me.tree_style=treeStyle;toast('Хадгаллаа ✓')}catch(e){fail(e)}};$('#lo').onclick=logout}}
+const WISH=[['💪 Урам','Чи чадна шүү, би чамд итгэдэг!'],['🙏 Баярлалаа','Үргэлж тусалдагт чинь баярлалаа.'],['😊 Магтаал','Чиний инээмсэглэл ангийг гэрэлтүүлдэг.'],['🎄 Ерөөл','Шинэ жилд хүсэл мөрөөдөл чинь бүхэн биелэг!']];
+function compose(id){const p=S.people.find(x=>x.id===id);if(!p)return;if(p.id===S.me.id){S.tab='me';return render()}
+const d=document.createElement('div');d.className='sheet';d.innerHTML=`<div role="dialog" aria-label="Захидал"><h3 style="font-size:17px">${esc(p.avatar)} ${esc(p.name)}-д захидал</h3><label>Захидлын төрөл</label><div class="letter-kind"><button type="button" class="on" data-kind="encouragement">💪 Урам</button><button type="button" data-kind="thanks">🙏 Талархал</button><button type="button" data-kind="compliment">🌟 Магтаал</button><button type="button" data-kind="wish">🎄 Ерөөл</button></div><label>Захидал</label><textarea id="lb" maxlength="600" placeholder="Сайхан үг бич…"></textarea><label class="task"><input type="checkbox" id="special-letter">🌟 2026 оны 12-р сарын 31-нд нээгдэх тусгай захидал</label><div class="chips">${WISH.map((w,i)=>`<button type="button" data-w="${i}">${w[0]}</button>`).join('')}</div><p class="note">${esc(p.name)} чамайг хэн гэдгийг мэдэхгүй. Харин админ бүх захидлыг хянадаг тул хүндэтгэлтэй бич.</p><button class="btn" id="ls">Илгээх</button><button class="btn ghost" id="lc">Болих</button></div>`;
+document.body.appendChild(d);let letterCategory='encouragement';d.querySelectorAll('[data-kind]').forEach(b=>b.onclick=()=>{letterCategory=b.dataset.kind;d.querySelectorAll('[data-kind]').forEach(x=>x.classList.toggle('on',x===b))});d.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{const t=$('#lb');t.value=(t.value?t.value+' ':'')+WISH[b.dataset.w][1]});d.onclick=e=>{if(e.target===d)d.remove()};$('#lc').onclick=()=>d.remove();
+$('#ls').onclick=async()=>{const bt=$('#ls'),isSpecial=$('#special-letter').checked;bt.disabled=true;try{await api('send_letter_scheduled',{p_token:S.token,p_to:id,p_body:$('#lb').value,p_special:isSpecial,p_category:letterCategory});d.remove();toast(isSpecial?'Тусгай захидал хадгалагдлаа. 12-р сарын 31-нд нээгдэнэ 🌟':'Захидал илгээгдлээ 💌');await load();render()}catch(e){fail(e);bt.disabled=false}}}
+
+/* ---------- admin ---------- */
+const AT=[['a1','✉️','Захидал'],['a2','🎁','Монита'],['a3','👥','Хүмүүс'],['out','🚪','Гарах']];
+function adminV(){const o=S.ov||{letters:[],santa:[],pairs:[],people_list:[]},t=S.tab;let b='';
+if(t==='a1')b=`<div class="card"><p class="note">Ангийн код: <b style="color:var(--gold)">${esc(o.class_code)}</b></p><p class="note">Админд бүх захидал болон Secret Santa чатын илгээгч, хүлээн авагч, агуулга харагдана. Зохисгүй мессежийг нууж болно.</p></div><div class="admin-filter"><input id="admin-search" placeholder="Илгээгч, хүлээн авагч, үгээр хайх…" value="${esc(S.adminFilter)}"></div>`+(o.letters.filter(l=>(l.from+' '+l.to+' '+l.body).toLowerCase().includes((S.adminFilter||'').toLowerCase())).map(l=>`<div class="item ${l.hidden?'hid':''}"><b>${esc(l.from)}</b> → <b>${esc(l.to)}</b><br>${l.special?'🌟 <b>12-р сарын 31-нд нээгдэх тусгай захидал</b><br>':''}${esc(l.body)}<br><small class="note">${new Date(l.at).toLocaleString('mn-MN')}</small><br><button class="btn sm ghost" data-h="letter:${l.id}" style="margin-top:6px">${l.hidden?'Буцааж нээх':'Нуух'}</button></div>`).join('')||'<p class="note">Захидал алга.</p>');
+if(t==='a2')b=`<div class="card"><p>${o.people} хүн бүртгэлтэй. Сугалаа: <b>${o.drawn?'хийгдсэн':'хийгдээгүй'}</b></p><button class="btn" id="dr">${o.drawn?'Дахин сугалах (мессежүүд устна)':'Сугалаа эхлүүлэх'}</button>${o.drawn?`<details style="margin-top:12px"><summary>Хэн хэнийг сугалсан (нууц зүйл задарна)</summary>${o.pairs.map(p=>`<div class="item">${esc(p.giver)} → ${esc(p.receiver)} ${p.is_golden?'<b style="color:#f4c85b">👑 Алтан монита · харилцан сугалсан</b>':''}</div>`).join('')}</details>`:''}</div><div class="admin-filter"><input id="admin-search" placeholder="Нэр эсвэл чатны үгээр хайх…" value="${esc(S.adminFilter)}"></div>`+o.santa.filter(m=>(m.giver+' '+m.receiver+' '+m.body).toLowerCase().includes((S.adminFilter||'').toLowerCase())).map(m=>`<div class="item ${m.hidden?'hid':''}"><b>${esc(m.role==='santa'?m.giver:m.receiver)}</b> → <b>${esc(m.role==='santa'?m.receiver:m.giver)}</b> <small class="note">(${m.role==='santa'?'Монита':'Хүлээн авагч'})</small><br>${esc(m.body)}<br><small class="note">${new Date(m.at).toLocaleString('mn-MN')}</small><br><button class="btn sm ghost" data-h="santa:${m.id}" style="margin-top:6px">${m.hidden?'Буцааж нээх':'Нуух'}</button></div>`).join('');
+if(t==='a3')b=o.people_list.map(p=>`<div class="item" style="display:flex;justify-content:space-between;align-items:center">${esc(p.avatar)} ${esc(p.name)}<button class="btn sm red" data-d="${p.id}">Устгах</button></div>`).join('')||'<p class="note">Хүн алга.</p>';
+return `<div class="wrap"><header><h1>Админ</h1><p>Захидал, мессежийг хянах</p></header>${b}</div>${nav(AT)}`}
+document.addEventListener('input',e=>{if(e.target.id==='admin-search'){S.adminFilter=e.target.value;const pos=e.target.selectionStart;render();const x=$('#admin-search');if(x){x.focus();x.setSelectionRange(pos,pos)}}});
+document.addEventListener('click',async e=>{const el=e.target.closest('nav [data-t],[data-h],[data-d],#dr,#rv');if(!el||!S.admin)return;
+try{if(el.dataset.t){if(el.dataset.t==='out')return logout();S.tab=el.dataset.t;S.adminFilter='';await load();return render()}
+if(el.dataset.h){const[k,id]=el.dataset.h.split(':');await api('admin_toggle',{p_token:S.token,p_kind:k,p_id:+id})}
+else if(el.dataset.d){if(!confirm('Энэ хүнийг устгах уу? Бүх захидал нь хамт устана.'))return;await api('admin_delete_person',{p_token:S.token,p_id:el.dataset.d})}
+else if(el.id==='rv'){if(!S.ov.revealed&&!confirm('Бүх сурагч өөрийн монитаг харна. Задлах уу?'))return;await api('admin_reveal',{p_token:S.token,p_on:!S.ov.revealed})}
+else if(el.id==='dr'){if(S.ov.drawn&&!confirm('Дахин сугалбал бүх монита мессеж устна. Үргэлжлүүлэх үү?'))return;await api('admin_draw',{p_token:S.token,p_redo:!!S.ov.drawn});toast('Сугалаа хийгдлээ 🎁')}
+await load();render()}catch(x){fail(x)}});
+const TITLE=document.title;
+async function poll(){if(!S.token||S.admin||!S.me||document.hidden)return;const a=S.letters.length,b=inbox(),old=JSON.stringify([S.people,S.letters,S.santa,S.thread]);await load();if(!S.token)return;
+if(S.letters.length>a){toast(`💌 Танд ${S.letters.length-a} шинэ захидал ирсэн байна!`);navigator.vibrate?.(200)}else if(inbox()>b)toast('🎁 Монитагаас шинэ мессеж ирлээ!');
+const n=newL()+newM();document.title=n?`(${n}) ${TITLE}`:TITLE;
+const busy=$('.sheet')||[...document.querySelectorAll('textarea')].some(t=>t===document.activeElement||(t.id!=='wish'&&t.value))||S.tab==='me';
+if(!busy&&old!==JSON.stringify([S.people,S.letters,S.santa,S.thread]))render()}
+setInterval(poll,15000);document.addEventListener('visibilitychange',poll);
+boot();
+</script>
+</body>
+</html>
